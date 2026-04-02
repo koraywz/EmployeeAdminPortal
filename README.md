@@ -20,20 +20,3 @@ Database: SQL Server
 ORM: Entity Framework Core 8.0
 API Docs: Swashbuckle.AspNetCore 6.6.2
 Build System: .NET SDK
-
-Project Structure:
-
-EmployeeAdminPortal/
-├── Controllers/
-│   ├── EmployeesController.cs      # Main API endpoints
-│   └── WeatherForecastController.cs # Sample controller
-├── Models/
-│   ├── Entities/
-│   │   └── Employee.cs             # Employee entity model
-│   ├── AddEmployeeDto.cs           # DTO for creating employees
-│   └── UpdateEmployeeDto.cs        # DTO for updating employees
-├── Data/
-│   └── ApplicationDbContext.cs     # EF Core DbContext
-├── Migrations/                      # Database migrations
-├── Program.cs                       # Application entry point
-└── EmployeeAdminPortal.csproj      # Project file
